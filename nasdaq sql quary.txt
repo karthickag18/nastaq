@@ -1,0 +1,94 @@
+1. use demo;
+
+2. select round(avg(market_cap)) as avg_market_cap, sector 
+from nasdaq
+where market_cap > 10000
+group by sector
+order by avg_market_cap desc
+limit 5;
+
+3. select symbol,name,last_price
+from nasdaq
+order by market_cap desc
+limit 6;
+
+4. select name,last_price
+from Nasdaq
+where symbol = 'amzn';
+
+5. select name,last_price
+from nasdaq
+where symbol = 'nvda';
+
+6. select name,last_price
+from nasdaq
+where symbol = 'googl';
+
+7. select name,last_price
+from nasdaq
+where symbol = 'msft';
+
+8. select name,last_price
+from nasdaq
+where symbol = 'aapl';
+
+9. select count(symbol) as symbol,
+       country
+from nasdaq
+where country is not null
+  and trim(country) <> ''
+group by country
+order by symbol desc
+limit 5;
+
+10. select case
+	when ipo_year between 1925 and 1935 then '1925-1935'
+    when ipo_year between 1936 and 1945 then '1936-1945'
+    when ipo_year between 1946 and 1955 then '1946-1955'
+    when ipo_year between 1956 and 1965 then '1956-1965'
+    when ipo_year between 1966 and 1975 then '1966-1975'
+    when ipo_year between 1976 and 1985 then '1976-1985'
+    when ipo_year between 1986 and 1995 then '1986-1995'
+    when ipo_year between 1996 and 2005 then '1996-2005'
+    when ipo_year between 2005 and 2015 then '2006-2015'
+    when ipo_year between 2016 and 2025 then '2016-2025'
+    else '2026'
+    end as ipo_years,count(symbol) as company
+from nasdaq
+group by ipo_years
+order by ipo_years desc
+limit 6;
+
+11. select count(symbol) as companys
+from nasdaq;
+
+12. select case
+when last_price between 0 and 100 then '0-100'
+when last_price between 101 and 200 then '101-200' 
+when last_price between 201 and 300 then '201-300' 
+when last_price between 301 and 400 then '301-400' 
+when last_price between 401 and 500 then '401-500' 
+when last_price between 501 and 600 then '501-600' 
+else '600 +'
+end as price,count(*)
+from nasdaq
+group by price;
+
+13.  select symbol,volume 
+from nasdaq
+order by volume desc
+limit 6;
+
+14. select sector,
+       avg(cast(replace(last_price, '$', '') as decimal(10,2))) as avg_price
+from nasdaq
+where sector is not null and trim(sector) <> ''
+group by sector;
+
+15. select count(symbol) as company,country,sector 
+from nasdaq
+group by country,sector;
+
+
+
+

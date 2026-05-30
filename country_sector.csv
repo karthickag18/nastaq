@@ -1,0 +1,209 @@
+company,country,sector
+216,"United States",Industrials
+245,"United States",
+864,"United States",Finance
+16,China,"Real Estate"
+10,"United Kingdom",Finance
+352,"United States",Technology
+16,China,"Health Care"
+578,"United States","Health Care"
+140,"United States","Real Estate"
+40,,
+7,Canada,"Health Care"
+1,Brazil,"Consumer Staples"
+428,"United States","Consumer Discretionary"
+8,France,"Health Care"
+37,"Hong Kong","Consumer Discretionary"
+75,"United States",Energy
+42,"United States","Consumer Staples"
+7,Switzerland,"Health Care"
+4,Ireland,"Consumer Discretionary"
+20,"United States",Telecommunications
+61,"United States",Utilities
+2,Taiwan,"Health Care"
+11,"Cayman Islands",
+2,Netherlands,"Consumer Discretionary"
+56,,"Consumer Discretionary"
+1,Brazil,"Real Estate"
+71,,Finance
+1,Taiwan,"Consumer Staples"
+20,Canada,"Basic Materials"
+4,Belgium,"Health Care"
+7,"Hong Kong",Technology
+13,Bermuda,Finance
+1,Luxembourg,"Consumer Staples"
+2,Malaysia,"Consumer Staples"
+54,China,"Consumer Discretionary"
+1,"United Arab Emirates","Consumer Discretionary"
+30,China,Finance
+29,China,Industrials
+52,China,Technology
+16,"United Kingdom","Health Care"
+18,Israel,Technology
+5,Ireland,"Health Care"
+5,Israel,Telecommunications
+18,"Hong Kong",Finance
+7,"United Kingdom","Consumer Discretionary"
+29,"United States",Miscellaneous
+3,Switzerland,Industrials
+1,Mexico,Telecommunications
+12,,"Consumer Staples"
+4,"Cayman Islands","Health Care"
+5,Singapore,Finance
+2,Bermuda,Technology
+4,"Hong Kong","Health Care"
+18,,"Health Care"
+3,Malaysia,Technology
+2,Argentina,"Consumer Discretionary"
+25,Israel,"Health Care"
+5,Netherlands,"Health Care"
+5,"United Kingdom",Technology
+14,"Cayman Islands",Finance
+3,Netherlands,Technology
+4,Denmark,"Health Care"
+6,Taiwan,Technology
+6,Germany,"Health Care"
+8,Canada,Industrials
+3,Israel,Utilities
+1,Peru,"Health Care"
+9,,"Basic Materials"
+16,,Industrials
+4,Canada,Finance
+3,Brazil,Utilities
+1,Malaysia,Energy
+7,Canada,Utilities
+2,,Utilities
+10,,"Real Estate"
+4,Bermuda,"Consumer Discretionary"
+13,Singapore,Technology
+1,Panama,Finance
+7,Singapore,"Health Care"
+4,Canada,"Real Estate"
+5,Bermuda,Energy
+3,Canada,"Consumer Staples"
+4,Brazil,Finance
+5,Canada,Energy
+4,China,
+1,Peru,"Basic Materials"
+7,Greece,"Consumer Discretionary"
+4,Malaysia,"Consumer Discretionary"
+1,Canada,Telecommunications
+14,Singapore,
+10,,Technology
+6,China,"Consumer Staples"
+1,Colombia,Finance
+2,Netherlands,Energy
+3,Canada,Technology
+5,"United Kingdom",Industrials
+1,Panama,"Consumer Discretionary"
+1,Argentina,Finance
+1,France,"Consumer Discretionary"
+1,Brazil,"Consumer Discretionary"
+8,Israel,Industrials
+2,Netherlands,Industrials
+19,"United States","Basic Materials"
+7,"Cayman Islands","Consumer Discretionary"
+4,Japan,Technology
+3,Singapore,Industrials
+3,"South Korea",Technology
+2,Jersey,"Consumer Discretionary"
+1,Uruguay,"Consumer Discretionary"
+3,Singapore,Energy
+1,Ireland,"Consumer Staples"
+1,Macau,Industrials
+1,Argentina,Utilities
+1,Chile,Utilities
+12,,Energy
+1,Macau,"Consumer Staples"
+1,"Costa Rica","Health Care"
+1,Israel,Finance
+1,"Puerto Rico",Technology
+20,Singapore,"Consumer Discretionary"
+1,"Cayman Islands","Consumer Staples"
+1,"United Kingdom",Miscellaneous
+1,"U.S. Virgin Islands",Finance
+2,Ireland,Technology
+1,Cambodia,"Consumer Discretionary"
+1,"Cayman Islands",Utilities
+1,Israel,Miscellaneous
+3,Australia,"Health Care"
+1,Guernsey,"Consumer Discretionary"
+4,Canada,"Consumer Discretionary"
+4,"Hong Kong",Industrials
+1,Australia,"Consumer Discretionary"
+1,Italy,"Health Care"
+1,"South Korea","Consumer Discretionary"
+4,Mexico,Finance
+1,Australia,Industrials
+1,"South Korea",
+1,India,Finance
+1,Turkey,"Consumer Discretionary"
+2,China,Telecommunications
+1,Australia,"Consumer Staples"
+1,Jordan,Finance
+1,"Cayman Islands",Telecommunications
+1,Netherlands,Finance
+4,Australia,Technology
+1,Ireland,Industrials
+1,Singapore,Utilities
+1,"South Korea",Utilities
+2,Mexico,"Consumer Staples"
+1,Kazakhstan,
+3,France,
+9,Japan,"Consumer Discretionary"
+1,Argentina,Industrials
+1,Chile,"Consumer Discretionary"
+1,"United Kingdom","Basic Materials"
+2,Taiwan,Finance
+1,India,"Consumer Discretionary"
+5,"Hong Kong",
+1,Belgium,Technology
+1,Luxembourg,Technology
+1,Luxembourg,"Basic Materials"
+4,Israel,"Consumer Discretionary"
+1,Sweden,"Consumer Discretionary"
+1,Finland,Technology
+1,"United Kingdom","Consumer Staples"
+1,Italy,"Consumer Discretionary"
+3,Australia,"Basic Materials"
+1,Jersey,"Health Care"
+1,"Marshall Islands","Consumer Discretionary"
+2,China,Energy
+1,Luxembourg,Industrials
+1,Curacao,"Health Care"
+1,Guernsey,"Health Care"
+2,Mexico,"Consumer Discretionary"
+1,Norway,Technology
+1,Sweden,"Consumer Staples"
+1,"Cayman Islands",Technology
+1,Greece,Technology
+1,"South Korea",Industrials
+1,Italy,Industrials
+3,Japan,
+2,Monaco,"Consumer Discretionary"
+2,Mexico,Industrials
+1,Luxembourg,"Consumer Discretionary"
+1,Chile,Industrials
+1,Switzerland,Technology
+1,Israel,"Consumer Staples"
+1,Brazil,Technology
+1,Canada,
+1,Brazil,"Basic Materials"
+1,Japan,"Health Care"
+1,Luxembourg,Miscellaneous
+1,Colombia,"Consumer Discretionary"
+2,Brazil,Telecommunications
+1,Germany,Technology
+1,Spain,Miscellaneous
+1,"Hong Kong","Consumer Staples"
+1,Switzerland,Finance
+1,,Telecommunications
+1,"United Kingdom",
+1,Mexico,Energy
+1,Australia,Energy
+1,Germany,Industrials
+1,"United Arab Emirates",Technology
+1,Philippines,"Consumer Discretionary"
+1,Taiwan,"Consumer Discretionary"
+1,Argentina,Energy
+1,Macau,"Consumer Discretionary"
